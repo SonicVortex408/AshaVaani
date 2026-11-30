@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html, body { background: #F7F5EC; color: #1D2621; }
+body { -webkit-tap-highlight-color: transparent; font-feature-settings: 'cv11'; }
+button { touch-action: manipulation; }
+:focus-visible { outline: 3px solid #D99A2B; outline-offset: 2px; border-radius: 12px; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

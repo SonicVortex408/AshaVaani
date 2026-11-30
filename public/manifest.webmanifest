@@ -1,0 +1,17 @@
+{
+  "name": "AshaVaani · A voice that cares",
+  "short_name": "AshaVaani",
+  "description": "Voice-first visit records for ASHA health workers.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F5EC",
+  "theme_color": "#174D3A",
+  "lang": "hi",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
