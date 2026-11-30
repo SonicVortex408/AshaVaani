@@ -1,5 +1,7 @@
 # AshaVaani · A voice that cares
 
+**Live:** https://ashavaani-nine.vercel.app · **ANM dashboard:** https://ashavaani-nine.vercel.app/dashboard/
+
 Voice-first visit records for India's ASHA health workers. After a home visit she taps one button and speaks the way she'd report to her supervisor, in her own language, mixing in English words:
 
 > "Sunita Devi, ward 4, saat mahine pregnant, BP 150 by 95, sar dard hai, Monday ko PHC jaane bola."
@@ -37,3 +39,9 @@ Next.js 15 (static export) · TypeScript · Tailwind CSS · GSAP · Lucide · In
 
 ### Production path
 Swap in Bhashini or Sarvam AI for Indic speech-to-text and text-to-speech, and an LLM with a strict JSON schema for extraction. The interface is already there: `parseVisit()` returns the same fields with per-field confidence, and `assessRisk()` re-checks the values in code.
+
+## Submission assets
+
+- `media/AshaVaani-demo.mp4`: demo video (1:47). Regenerate with `node scripts/demo/record.js` while `npx serve out -l 4173` serves the build (copy `scripts/demo/stage.html` and `public/icon.svg` into `out/` first). The demo video uses a scripted stand-in for the mic and speaker and shows both sides as speech bubbles.
+- `media/AshaVaani-pitch-deck.pdf`: pitch deck (source: `scripts/deck/deck.html`).
+- `media/screens/`: UI screenshots.

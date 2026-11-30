@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><title>AshaVaani demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+Devanagari:wght@600&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#F7F5EC;font-family:Inter,'Noto Sans Devanagari',sans-serif;color:#1D2621}
+#bg{position:absolute;inset:0;background:radial-gradient(circle at 70% 40%,#DCEBE2 0,#F7F5EC 55%)}
+#brand{position:absolute;left:90px;top:70px;display:flex;align-items:center;gap:16px;font-weight:800;font-size:34px;color:#174D3A}
+#brand i{width:56px;height:56px;border-radius:16px;background:#174D3A;display:inline-block;background-image:url(icon.svg);background-size:cover}
+#cap{position:absolute;left:90px;top:250px;width:760px;transition:opacity .4s}
+#cap .k{font-size:22px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#70A88A}
+#cap h1{font-size:60px;line-height:1.1;margin:.25em 0;font-weight:800;color:#174D3A}
+#cap p{font-size:30px;line-height:1.45;color:#55605A;margin:0}
+#phone{position:absolute;left:1010px;top:40px;width:426px;height:1000px;border-radius:56px;background:#111;padding:14px;box-shadow:0 40px 80px rgba(23,77,58,.25);transition:all .6s}
+#phone iframe{width:390px;height:844px;border:0;border-radius:42px;transform:scale(1.0256);transform-origin:0 0;background:#F7F5EC}
+#wide{position:absolute;inset:60px 60px 60px 60px;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.2);display:none;background:#fff}
+#wide iframe{width:100%;height:100%;border:0}
+.bub{position:absolute;max-width:430px;padding:22px 26px;border-radius:26px;font-size:27px;line-height:1.4;font-weight:600;opacity:0;transition:opacity .35s,transform .35s;transform:translateY(10px)}
+.bub.on{opacity:1;transform:none}.bub b{display:block;font-size:17px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;opacity:.75}
+#asha{left:470px;top:720px;background:#fff;border:3px solid #D99A2B;color:#1D2621;max-width:520px}
+#app{left:1470px;top:300px;background:#174D3A;color:#F7F5EC}
+#title{position:absolute;inset:0;background:#174D3A;color:#F7F5EC;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transition:opacity .6s;z-index:5}
+#title h1{font-size:110px;margin:0;font-weight:800}#title p{font-size:40px;opacity:.85;margin:.4em 0 0}#title small{font-size:26px;opacity:.6;margin-top:60px}
+</style></head><body>
+<div id="bg"></div><div id="brand"><i></i>AshaVaani</div>
+<div id="cap"><div class="k"></div><h1></h1><p></p></div>
+<div id="phone"><iframe id="f" src="about:blank"></iframe></div>
+<div id="wide"><iframe id="w" src="about:blank"></iframe></div>
+<div id="asha" class="bub"><b>🎙 ASHA worker says</b><span></span></div>
+<div id="app" class="bub"><b>🔊 AshaVaani says</b><span></span></div>
+<div id="title"><h1>AshaVaani</h1><p>Speak the visit. Get the health record.</p><small>Voice-first records for India's 10 lakh ASHA health workers</small></div>
+<script>
+const $=s=>document.querySelector(s);let ta,tb;
+window.cap=(k,h,p)=>{$('#cap').style.opacity=0;setTimeout(()=>{$('#cap .k').textContent=k;$('#cap h1').textContent=h;$('#cap p').textContent=p||'';$('#cap').style.opacity=1},400)};
+window.title=(on,h,p,s)=>{if(h){$('#title h1').textContent=h;$('#title p').textContent=p||'';$('#title small').textContent=s||''}$('#title').style.opacity=on?1:0;$('#title').style.pointerEvents=on?'auto':'none'};
+window.wide=(on,url)=>{$('#wide').style.display=on?'block':'none';$('#phone').style.display=on?'none':'block';$('#cap').style.display=on?'none':'block';if(url)$('#w').src=url};
+window.addEventListener('message',e=>{const d=e.data||{};const el=d.who==='asha'?$('#asha'):d.who==='app'?$('#app'):null;if(!el)return;
+ if(d.text){el.querySelector('span').textContent=d.text;el.classList.add('on')} else el.classList.remove('on')});
+</script></body></html>

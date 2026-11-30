@@ -1,0 +1,157 @@
+<!doctype html><html><head><meta charset="utf-8"><title>AshaVaani pitch deck</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
+<style>
+@page{size:1920px 1080px;margin:0}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,sans-serif;color:#1D2621}
+.s{width:1920px;height:1080px;position:relative;overflow:hidden;background:#F7F5EC;padding:80px 130px 110px;page-break-after:always;display:flex;flex-direction:column}
+.k{font-size:24px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#70A88A;margin-bottom:18px}
+h1{font-size:64px;line-height:1.08;margin:0 0 30px;color:#174D3A;font-weight:800;max-width:1500px}
+h2{font-size:30px;margin:0 0 8px;color:#174D3A}
+p,li{font-size:27px;line-height:1.5;color:#3d4842}
+ul{margin:0;padding-left:34px}li{margin:6px 0}
+.ft{position:absolute;left:130px;bottom:50px;font-size:20px;color:#8a948e;display:flex;gap:14px;align-items:center}
+.ft i{width:30px;height:30px;border-radius:9px;background:url(../../public/icon.svg) center/cover}
+.n{position:absolute;right:130px;bottom:50px;font-size:20px;color:#8a948e}
+.dark{background:#174D3A;color:#F7F5EC}.dark h1{color:#F7F5EC}.dark p{color:#cfe3d6}
+.grid{display:grid;gap:28px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border-radius:22px;padding:34px;box-shadow:0 4px 20px rgba(23,77,58,.07)}
+.card p{font-size:26px;margin:0}
+.big{font-size:72px;font-weight:800;color:#174D3A;line-height:1}
+.alert{color:#C94C4C}
+.quote{font-size:40px;line-height:1.4;font-weight:600;color:#174D3A;background:#fff;border-left:10px solid #D99A2B;padding:30px 40px;border-radius:18px;margin:10px 0 30px}
+.phones{display:flex;gap:30px;align-items:flex-start}
+.phones img{width:300px;border-radius:30px;box-shadow:0 18px 40px rgba(23,77,58,.18);border:8px solid #111}
+.step{display:flex;gap:20px;align-items:flex-start;margin-bottom:14px}.step b{flex:0 0 54px;height:54px;border-radius:50%;background:#174D3A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px}
+.step p{margin:2px 0 0;font-size:24px}
+table{border-collapse:collapse;width:100%;font-size:26px}td,th{padding:16px 18px;text-align:left;border-bottom:2px solid #E8DCC5}th{color:#55605A;font-size:20px;text-transform:uppercase;letter-spacing:.08em}
+.tag{display:inline-block;padding:6px 16px;border-radius:999px;background:#DCEBE2;color:#174D3A;font-weight:700;font-size:22px;margin:4px 6px 4px 0}
+</style></head><body>
+
+<section class="s dark" style="justify-content:center">
+  <img src="../../public/icon.svg" style="width:130px;border-radius:30px;margin-bottom:40px">
+  <h1 style="font-size:130px;margin-bottom:10px">AshaVaani</h1>
+  <p style="font-size:46px;margin:0">Speak the visit. Get the health record.</p>
+  <p style="font-size:30px;margin-top:50px;opacity:.75">Voice-first visit records for India's 10 lakh ASHA health workers<br>Scaler × Wispr hackathon · 2026</p>
+</section>
+
+<section class="s">
+  <div class="k">The problem</div>
+  <h1>Every home visit ends in paperwork, and paperwork loses patients</h1>
+  <div class="grid g2" style="gap:60px">
+    <ul>
+      <li>After each visit, ASHA workers record check-ups, newborn weights, vaccines, symptoms and follow-up dates</li>
+      <li>That means long paper registers, or typing into apps on small phones, often in English or a script that's slow to type</li>
+      <li>Records get filled in late, cut short, or written from memory at night</li>
+    </ul>
+    <div>
+      <div class="quote">A high-risk pregnancy that needed a follow-up this week ends up as a half-filled line in a register.</div>
+      <p><b class="alert">Every missed or wrong entry</b> can mean a mother or child isn't followed up on time.</p>
+    </div>
+  </div>
+  <div class="ft"><i></i>AshaVaani</div><div class="n">2</div>
+</section>
+
+<section class="s">
+  <div class="k">Our users</div>
+  <h1>Built for the ASHA worker, not for a desk</h1>
+  <div class="grid g3">
+    <div class="card"><div class="big">10 lakh</div><p style="margin-top:14px">ASHA workers across rural and semi-urban India, each serving about 1,000 people</p></div>
+    <div class="card"><div class="big">5–8×</div><p style="margin-top:14px">home visits a day, recorded standing in a doorway or walking between houses</p></div>
+    <div class="card"><div class="big">25–50</div><p style="margin-top:14px">years old, comfortable with WhatsApp voice notes but slow at typing</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:40px;gap:60px">
+    <div><h2>Who she is</h2><ul><li>Speaks Hindi, Marathi, Bhojpuri, Bengali or Tamil with a local accent</li><li>Mixes in English medical words: "BP", "injection", "PHC"</li><li>Hands busy with registers, medicines and weighing scales</li></ul></div>
+    <div><h2>Who else benefits</h2><ul><li><b>Pregnant women, newborns and children</b>, whose care depends on a follow-up being written down</li><li><b>ANMs and PHC staff</b>, who get complete, same-day data instead of registers updated days later</li></ul></div>
+  </div>
+  <div class="ft"><i></i>AshaVaani</div><div class="n">3</div>
+</section>
+
+<section class="s">
+  <div class="k">The product</div>
+  <h1>One button. She speaks. AshaVaani does the paperwork.</h1>
+  <div class="grid" style="grid-template-columns:1.05fr 1fr;gap:60px">
+    <div>
+      <div class="quote" style="font-size:29px;padding:22px 32px;margin-bottom:22px">"Sunita Devi, ward 4, saat mahine pregnant, BP 150 by 95, sar dard hai, Monday ko PHC jaane bola."</div>
+      <div class="step"><b>1</b><div><h2>Structures it</h2><p>Patient, ward, category, readings, symptoms, action, follow-up date and place, each with a confidence score</p></div></div>
+      <div class="step"><b>2</b><div><h2>Reads it back aloud</h2><p>Numbers digit by digit. She confirms with "Haan", or fixes one field by voice</p></div></div>
+      <div class="step"><b>3</b><div><h2>Flags danger</h2><p>High BP in pregnancy, a newborn under 2 kg or a fever over 102°F gives a red alert: "Tell the ANM or PHC today"</p></div></div>
+      <div class="step"><b>4</b><div><h2>Reminds her</h2><p>"Aaj 3 follow-up hain. Pehla: Sunita Devi, PHC."</p></div></div>
+    </div>
+    <div class="phones" style="justify-content:flex-end">
+      <img src="../../media/screens/2-home.png"><img src="../../media/screens/4-confirm.png" style="margin-top:90px">
+    </div>
+  </div>
+  <div class="ft"><i></i>AshaVaani</div><div class="n">4</div>
+</section>
+
+<section class="s">
+  <div class="k">Working prototype</div>
+  <h1>Speak → check → confirm → alert → ANM sees it the same day</h1>
+  <div class="phones" style="gap:26px">
+    <img src="../../media/screens/3-listening.png" style="width:260px"><img src="../../media/screens/4-confirm.png" style="width:260px">
+    <img src="../../media/screens/5-high-risk.png" style="width:260px"><img src="../../media/screens/6-saved.png" style="width:260px">
+    <img src="../../media/screens/8-anm-dashboard.png" style="width:520px;border-width:6px;border-radius:16px;align-self:center">
+  </div>
+  <p style="margin-top:34px">Live: <b>ashavaani-nine.vercel.app</b> · Installable PWA · Works offline · No API keys needed</p>
+  <div class="ft"><i></i>AshaVaani</div><div class="n">5</div>
+</section>
+
+<section class="s">
+  <div class="k">Why voice first</div>
+  <h1>Voice isn't a feature here. It's the only input that fits her day.</h1>
+  <div class="grid g4">
+    <div class="card"><h2>Talking is her fastest skill</h2><p>She reports to supervisors by voice all day. Typing in Indic scripts is slow and error-prone.</p></div>
+    <div class="card"><h2>Hands and feet are busy</h2><p>Registers, medicines, weighing scales, walking between houses.</p></div>
+    <div class="card"><h2>No literacy or English barrier</h2><p>Her language, her dialect, code-mixing welcome. Large text and one big button.</p></div>
+    <div class="card"><h2>Safe by design</h2><p>Mandatory read-back, numbers repeated, unclear fields asked again rather than guessed.</p></div>
+  </div>
+  <div class="ft"><i></i>AshaVaani</div><div class="n">6</div>
+</section>
+
+<section class="s">
+  <div class="k">What it depends on</div>
+  <h1>Dependencies, and how we handle each one</h1>
+  <table>
+    <tr><th>Dependency</th><th>Prototype today</th><th>Production</th></tr>
+    <tr><td><b>Speech-to-text</b> in Indian languages</td><td>Browser speech recognition (hi / mr / bn / ta-IN)</td><td>Bhashini (Govt. of India) or Sarvam AI, tuned for accents and code-mixed speech</td></tr>
+    <tr><td><b>Understanding</b> the visit</td><td>On-device Hinglish + Devanagari parser with per-field confidence</td><td>LLM with a strict JSON schema; values re-checked in code (BP range, dates)</td></tr>
+    <tr><td><b>Voice read-back</b></td><td>Browser text-to-speech</td><td>Natural Indic TTS, slowed down for numbers</td></tr>
+    <tr><td><b>Connectivity</b></td><td>Offline-first PWA, IndexedDB, background sync</td><td>Same, plus a block server and sync to HMIS / RCH portal</td></tr>
+    <tr><td><b>Adoption</b></td><td>Low-end Android phone, opens from a link</td><td>Block health office accepts AshaVaani records in place of paper</td></tr>
+  </table>
+  <div class="ft"><i></i>AshaVaani</div><div class="n">7</div>
+</section>
+
+<section class="s">
+  <div class="k">Launch plan</div>
+  <h1>From one block to every district</h1>
+  <div class="grid g4">
+    <div class="card"><span class="tag">Month 0–1</span><h2>Field test</h2><p>10 ASHA workers in one block. Tune the vocabulary on real recordings, local names and dialect words.</p></div>
+    <div class="card"><span class="tag">Month 1–4</span><h2>Pilot</h2><p>50 ASHAs + their ANMs. The block office accepts voice records in place of paper. Compare with a nearby block.</p></div>
+    <div class="card"><span class="tag">Month 4–9</span><h2>District</h2><p>Bhashini integration, more languages, sync into HMIS/RCH. Training via ASHA facilitators and WhatsApp videos.</p></div>
+    <div class="card"><span class="tag">Year 2</span><h2>State scale</h2><p>Partner with the State NHM. Free for workers; funded through NHM digital-health budgets and CSR.</p></div>
+  </div>
+  <div class="ft"><i></i>AshaVaani</div><div class="n">8</div>
+</section>
+
+<section class="s">
+  <div class="k">How we'll know it worked</div>
+  <h1>Pilot success metrics</h1>
+  <div class="grid g4">
+    <div class="card"><div class="big">&lt;1 min</div><p style="margin-top:14px">to record a visit, down from ~10 min of paper plus app entry</p></div>
+    <div class="card"><div class="big">&gt;90%</div><p style="margin-top:14px">of visits recorded the same day</p></div>
+    <div class="card"><div class="big">&gt;95%</div><p style="margin-top:14px">of records with a follow-up date filled in</p></div>
+    <div class="card"><div class="big">48 h</div><p style="margin-top:14px">for high-risk pregnancies to be followed up, compared with a block without the app</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:44px;gap:60px">
+    <div><h2>Main risk: mishearing</h2><p>A wrong BP or date is dangerous. So read-back and confirmation are mandatory, numbers are repeated, and unclear fields are asked again.</p></div>
+    <div><h2>Second risk: adoption</h2><p>If supervisors still demand the paper register, the app is extra work. The pilot needs the block office to accept AshaVaani records.</p></div>
+  </div>
+  <div class="ft"><i></i>AshaVaani</div><div class="n">9</div>
+</section>
+
+<section class="s dark" style="justify-content:center">
+  <h1 style="font-size:100px">The paperwork disappears.<br>Her day stays the same.</h1>
+  <p style="font-size:36px;margin-top:30px">Live demo: ashavaani-nine.vercel.app<br>Code: github.com/SonicVortex408/AshaVaani</p>
+</section>
+</body></html>
