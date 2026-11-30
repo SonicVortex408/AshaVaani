@@ -25,6 +25,16 @@ AshaVaani then:
 
 ## Run
 
+**One command (Docker):**
+
+```bash
+docker compose up --build
+```
+
+Then open http://localhost:3000 (ANM dashboard: http://localhost:3000/dashboard/). No secret keys or environment variables are needed.
+
+**Without Docker:**
+
 ```bash
 npm install
 npm run dev        # http://localhost:3000
