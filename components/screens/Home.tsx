@@ -168,7 +168,7 @@ export default function Home({ worker, visits, lang, online, pending, syncing, o
         <button
           className="underline"
           onClick={async () => {
-            await resetDemo();
+            await resetDemo().catch(() => {});
             location.reload();
           }}
         >

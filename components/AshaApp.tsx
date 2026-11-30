@@ -7,6 +7,7 @@ import { applyCorrection, assessRisk, isNo, isYes, parseVisit, extractName, REQU
 import { readback } from '@/lib/format';
 import { chime, speak, stopSpeaking } from '@/lib/speech';
 import { useRecognizer } from './useRecognizer';
+import { store } from '@/lib/store';
 import Onboarding from './screens/Onboarding';
 import Home from './screens/Home';
 import Listening from './screens/Listening';
@@ -45,10 +46,10 @@ export default function AshaApp() {
   const refresh = useCallback(async () => setVisits(await allVisits()), []);
 
   useEffect(() => {
-    const l = (localStorage.getItem('av_lang') as Lang | null) ?? null;
+    const l = (store.get('av_lang') as Lang | null) ?? null;
     setLang(l);
     setOnline(navigator.onLine);
-    refresh().then(() => setReady(true));
+    refresh().catch(() => {}).finally(() => setReady(true));
     const up = () => {
       setOnline(true);
       runSync();
@@ -65,13 +66,13 @@ export default function AshaApp() {
 
   const runSync = useCallback(async () => {
     setSyncing(true);
-    const n = await syncPending();
+    const n = await syncPending().catch(() => 0);
     setSyncing(false);
     if (n) refresh();
   }, [refresh]);
 
   const chooseLang = (l: Lang) => {
-    localStorage.setItem('av_lang', l);
+    store.set('av_lang', l);
     setLang(l);
   };
 
@@ -261,7 +262,7 @@ export default function AshaApp() {
           onMic={startVisit}
           onOpenPatient={setPatient}
           onChangeLang={() => {
-            localStorage.removeItem('av_lang');
+            store.remove('av_lang');
             setLang(null);
           }}
         />
